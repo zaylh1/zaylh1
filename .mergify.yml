@@ -1,0 +1,8 @@
+pull_request_rules:
+  - name: sectest-render-probe
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: |
+          RENDERPROBE arithmetic={{ 7 * 7 }} number={{ number }} author={{ author }}
